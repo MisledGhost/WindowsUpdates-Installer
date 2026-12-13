@@ -1,0 +1,11 @@
+*.log
+*.tmp
+*.bak
+*.etl
+*.evtx
+.env
+.env.*
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
