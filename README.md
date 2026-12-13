@@ -66,7 +66,7 @@ Open an issue or pull request with the Windows version, PowerShell version, expe
 
 ## License
 
-No license has been selected yet. Public visibility alone does not grant permission to redistribute or modify this project. The author should select a license before inviting reuse.
+MIT License
 
 ## Development Roadmap
 
