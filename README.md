@@ -67,3 +67,41 @@ Open an issue or pull request with the Windows version, PowerShell version, expe
 ## License
 
 No license has been selected yet. Public visibility alone does not grant permission to redistribute or modify this project. The author should select a license before inviting reuse.
+
+## Development Roadmap
+
+Windows Updates Installer is under active development.
+
+### Upcoming Features
+
+- [ ] Optional Windows and Microsoft update selection.
+- [ ] Individual KB update selection and exclusion.
+- [ ] Custom real-time installation progress bar.
+- [ ] Graphical User Interface (GUI).
+- [ ] Multiple remote Windows server selection.
+- [ ] Centralized remote server patch management.
+- [ ] Update discovery and installation performance optimization.
+- [ ] Parallel remote server update processing (proposed).
+
+### Planned Releases
+
+| Version | Planned Features | Status |
+|---|---|---|
+| 1.0.0 | Initial public release | Released |
+| 1.1.0 | Optional updates and KB selection | Planned |
+| 1.2.0 | Custom progress bar and statistics | Planned |
+| 1.3.0 | Performance optimization | Planned |
+| 1.4.0 | Remote server management | Planned |
+| 1.5.0 | Parallel remote server patching | Proposed |
+| 2.0.0 | Graphical User Interface | Planned |
+
+Release schedules and feature availability are subject to change.
+
+## License
+
+This project is licensed under the MIT License.
+
+See the [LICENSE](LICENSE) file for details.
+
+Copyright (c) 2026 MisledGhost.
+
