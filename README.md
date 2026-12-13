@@ -64,9 +64,6 @@ If dependency installation fails, verify network access, repository configuratio
 
 Open an issue or pull request with the Windows version, PowerShell version, expected behavior and sanitized error output. Do not include credentials, internal hostnames or sensitive logs.
 
-## License
-
-MIT License
 
 ## Development Roadmap
 
